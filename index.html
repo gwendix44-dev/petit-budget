@@ -140,7 +140,7 @@ function load(k,f){try{return JSON.parse(localStorage.getItem(k))||f}catch(e){re
 const $=i=>document.getElementById(i);
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){$("msg").textContent="Sauvegarde impossible sur cet appareil (stockage plein ou bloqué).";return false}}
 let st=load("pb-f",{v:"Nantes",max:13,t:"all",c:"any"}),mine=load("pb-m",[]),edit=load("pb-e",{}),fav=load("pb-s",[]),geo=load("pb-g",{}),tab="home";
-const T={r:"Restaurant",s:"Street food",f:"Fast food"},C={full:"Repas complet",pb:"Plat + boisson",pd:"Plat + dessert",p:"Contenu à compléter"};
+const T={r:"Restaurant",s:"Street food",f:"Fast food"},C={full:"Repas complet",pb:"Plat + boisson",pd:"Plat + dessert",p:"Plat seul ou non précisé"};
 const all=()=>D.concat(mine).map(d=>Object.assign({},d,edit[d.id]));
 const eur=n=>(+n).toFixed(2).replace(".",",").replace(",00","")+" €";
 const px=d=>(d.ap&&!d.ok?"≈ ":"")+eur(d.p);
