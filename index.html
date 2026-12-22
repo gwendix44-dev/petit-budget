@@ -157,6 +157,7 @@ Object.assign(D.find(d=>d.id==="p6"),{"m": "Calcul : entrée dès 1 ou 2 € + p
 Object.assign(D.find(d=>d.id==="p7"),{"u": "https://www.timeout.com/paris/en/feature/food/pariss-best-cheap-eats", "s": "Time Out, avril 2026, recoupé par Paris Select Book, mars 2026", "h": "Mercredi 12h-14h30 et 19h-22h30, jeudi à samedi 12h-14h30, fermé dimanche à mardi", "hu": "https://famirestaurant.com/", "m": "Entrée 3 € + plat (6,50 à 16 €) + dessert 3,50 € ; formule entrée-plat-dessert à 15,50 €", "k": 2});
 Object.assign(D.find(d=>d.id==="p8"),{"m": "Calcul : œufs mayo 2,50 € + poulet-frites 9,80 €, carafe d'eau. Repas typique à la carte : environ 20 € hors boissons (Paris Gourmand)."});
 Object.assign(D.find(d=>d.id==="p9"),{"p": 9.8, "ap": 1, "m": "Plat unique 6,90 € + dessert 2,90 € (tarifs de 2025 ; Sortir à Paris annonce moins de 10 € le déjeuner en 2026), carafe d'eau"});
+Object.assign(D.find(d=>d.id==="p8"),{a:"22 boulevard de Clichy, 75018",q:"22 boulevard de Clichy, 75018"});
 const level=d=>d.ok?"Vérifié par toi":!d.s?"Ajout personnel":d.k===0?"Prix à vérifier":/officiel|selon le restaurant/.test(d.s)?"Source officielle":/Uber/.test(d.s)?"Plateforme de livraison":/annuaire|TheFork/i.test(d.s)?"Annuaire":"Article ou guide";
 
 function load(k,f){try{return JSON.parse(localStorage.getItem(k))||f}catch(e){return f}}
